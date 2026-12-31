@@ -34,7 +34,7 @@ A cloud-based remote sensing study quantifying pre-monsoon **Land Surface Temper
 | **High-Resolution Thermal & Optical** | USGS Landsat 8 & 9 Collection 2, Level-2 (`LANDSAT/LC08/C02/T1_L2`, `LANDSAT/LC09/C02/T1_L2`), Pre-Monsoon (Mar–May, 2024–2025) |
 | **Long-Term SUHI Time Series** | NASA MODIS Terra 8-Day LST (`MODIS/061/MOD11A2`, 1 km), Pre-Monsoon (Mar–May, 2016–2025) |
 | **Pre-processing** | Cloud/cloud-shadow masking via `QA_PIXEL` bitmask, Collection 2 scale factor conversion to °C, valid-range filtering (15 °C–65 °C) |
-| **SUHI Definition** | $\text{SUHI} = \text{LST}_{\text{Urban (0–4 km)}} - \text{LST}_{\text{Rural (8–15 km)}}$ |
+| **SUHI Definition** | SUHI = LST<sub>Urban (0–4 km)</sub> − LST<sub>Rural (8–15 km)</sub> |
 | **Tech Stack** | Google Earth Engine (Python API), Google Colab, NumPy, Matplotlib |
 
 ---
@@ -44,3 +44,11 @@ A cloud-based remote sensing study quantifying pre-monsoon **Land Surface Temper
 **Yuvraj Dahariya**  
 M.A. Geography | UGC-NET Qualified | Urban Climate, GIS & Remote Sensing  
 *Reproducible analysis workflow developed in Google Earth Engine & Google Colab.*
+
+---
+
+## References
+
+* **Khan, Z. T., & Bera, D. (2019).** *Assessment of Urban Heat Island in Bilaspur City, Chhattisgarh.* Journal of Global Resources, 6(01), 189–197.
+* **Gupta, P. K., Gupta, R. K., & Jayaswal, R. (2021).** *Determination of Land Surface Temperature in Relation to Changing Land-Use / Land Cover Pattern at Urban Area of Bilaspur City [CG] through Temporal Remote Sensing & GIS.* IJSR, 10(4).
+* **Halder, B., & Bandyopadhyay, J. (2021).** *Evaluating the impact of climate change on urban environment using geospatial technologies in the planning area of Bilaspur, India.* Environmental Challenges, 5, 100286.
