@@ -1,4 +1,5 @@
 # Spatial Assessment of Urban Heat Island (UHI) & Land Surface Temperature Dynamics in Bilaspur, Chhattisgarh
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25821008.svg)](https://doi.org/10.5281/zenodo.25821008)
 
 A cloud-based remote sensing study quantifying pre-monsoon **Land Surface Temperature (LST)**, **vegetation cooling efficiency (NDVI)**, and **10-year Surface Urban Heat Island (SUHI)** dynamics across **Bilaspur, Chhattisgarh** using **Google Earth Engine (GEE)** and **Python**.
 
