@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Spatial Assessment of Urban Heat Island (UHI) & LST Dynamics in Bilaspur, Chhattisgarh"
+message: "If you use this code or analysis, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: "Yuvraj"
+    family-names: "Dahariya"
+    orcid: "https://orcid.org/0009-0000-4846-1023"
+    affiliation: "Atal Bihari Vajpayee Vishwavidyalaya, Bilaspur"
+repository-code: "https://github.com/YuvrajDahariya/bilaspur-urban-heat-island"
+url: "https://github.com/YuvrajDahariya/bilaspur-urban-heat-island"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-31"
+keywords:
+  - "Urban Heat Island"
+  - "Land Surface Temperature"
+  - "Google Earth Engine"
+  - "Landsat 8"
+  - "Landsat 9"
+  - "MODIS"
+  - "Bilaspur"
+  - "Urban Climatology"
+  - "Remote Sensing"
